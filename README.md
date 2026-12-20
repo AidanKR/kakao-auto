@@ -12,6 +12,8 @@ Leave KakaoTalk open on the Chats tab and press Enter. It cycles through every r
 
 한국어 안내는 [아래](#한국어) 에 있습니다.
 
+More from the author: [loook.day](https://loook.day/en/?from=github) · [YouTube (Korean)](https://www.youtube.com/@aidankr8212) — 만든 사람의 다른 글과 영상: [loook.day](https://loook.day/?from=github) · [유튜브](https://www.youtube.com/@aidankr8212)
+
 <sub>KakaoTalk scraper · KakaoTalk exporter · chat archiver · KakaoTalk backup · Windows chat automation · read-only messenger backup · 카카오톡 자동 수집 · 카카오톡 대화 백업 · 카카오톡 스크래퍼 · 카카오톡 대화 내보내기 · 카톡 백업</sub>
 
 ![Dashboard — who's waiting on you, activity heatmap, gone-quiet rooms](docs/dashboard.png)
